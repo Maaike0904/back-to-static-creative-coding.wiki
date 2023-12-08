@@ -174,10 +174,10 @@ Voor de animatie van de balletjes is veel javascript gebruikt, omdat ik nog niet
 ```
 
 # Integreren
-## W3C validator
 Ik heb mijn website via Netlify en Vercel live gezet, maar de background-image verdwijnt helaas. [Hier](https://back-to-static-creative-coding-gamma.vercel.app/) is de live link naar mijn footer. 
 
 # Testen
+## W3C validator
 Ik heb mijn code door de w3c validator gehaald
 <img width="1185" alt="Scherm­afbeelding 2023-12-08 om 12 37 31" src="https://github.com/Maaike0904/back-to-static-creative-coding/assets/112861144/b7473a95-0492-4d64-adef-5f5ebf2c168b">
 
