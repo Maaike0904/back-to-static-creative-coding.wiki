@@ -15,7 +15,7 @@
 In mijn code heb ik veel javascript gebruikt.
 
 ### Variable font animation
-```
+```CSS
   h2 {
     color: white;
     font-size: 1.3rem;
