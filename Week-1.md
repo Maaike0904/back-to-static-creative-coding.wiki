@@ -12,9 +12,8 @@
 ![WhatsApp Image 2023-12-08 at 13 05 58](https://github.com/Maaike0904/back-to-static-creative-coding/assets/112861144/0c91eb5d-892a-4a6e-8dec-9cd86d6e5222)
 
 
-#Bouwen
-## Code
-In mijn code heb ik veel javascript gebruikt.
+# Bouwen
+In mijn code heb ik veel javascript gebruikt voor het laten stuiteren van de ballen. Ik heb ook een font animation gemaakt. Over deze 2 stukken code leg ik hier onder meer uit.
 
 ### Variable font animation
 ```CSS
