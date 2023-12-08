@@ -172,3 +172,8 @@ Voor de animatie van de balletjes is veel javascript gebruikt, omdat ik nog niet
       bal.splice(0, 1);
     }, 400);
 ```
+
+# Integreren
+Ik heb mijn website via netlify en vercel live gezet, maar de background-image verdwijnt helaas. [Hier](https://back-to-static-creative-coding-gamma.vercel.app/) is de live link naar mijn footer. 
+
+# Testen
