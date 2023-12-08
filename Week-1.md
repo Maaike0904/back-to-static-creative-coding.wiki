@@ -48,7 +48,7 @@ Bij de keyframes heb ik 0% en 100% gebruikt. Zo vind de animatie binnen de 0 en 
 
 ### Balletjes animatie
 Voor de animatie van de balletjes is veel javascript gebruikt, omdat ik nog niet heel goed ben in javascript heb ik er juist wel voor gekozen om het te gebruiken. Wel heb ik heel veel comments toegevoegd bij elk stukje code zodat ik weet wat ik er allemaal is gebruikt en wat je allemaal nodig hebt voor deze animatie.
-```
+```Js
  // Canvas id word aangesproken
     var canvas = document.getElementById("canvas");
     //  Hier wordt de 2D-context van het canvas verkregen en toegewezen aan de variabele c. Deze context wordt vaak gebruikt voor het tekenen van grafische elementen op het canvas.
