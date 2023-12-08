@@ -7,8 +7,10 @@
 
 #Ontwerpen
 ## Schetsen
+![WhatsApp Image 2023-12-08 at 12 58 04](https://github.com/Maaike0904/back-to-static-creative-coding/assets/112861144/78f01371-ae17-444b-a57c-db77b9385f9a)
+![WhatsApp Image 2023-12-08 at 12 58 04](https://github.com/Maaike0904/back-to-static-creative-coding/assets/112861144/8ea19c24-ee41-4439-b4b2-2843449af59c)
+![WhatsApp Image 2023-12-08 at 13 05 58](https://github.com/Maaike0904/back-to-static-creative-coding/assets/112861144/0c91eb5d-892a-4a6e-8dec-9cd86d6e5222)
 
-## Breakdown schets
 
 #Bouwen
 ## Code
