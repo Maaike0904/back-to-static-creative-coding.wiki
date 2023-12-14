@@ -17,6 +17,7 @@ Uit de conceptroulette kreeg ik het volgende onderwerp:
       <div class="cursor"></div>
     </ul>
 ```
+Ik heb een cursor class toegevoegd binnen mijn unordered list.
 ### CSS
 ```CSS
     .cursor {
@@ -30,7 +31,7 @@ Uit de conceptroulette kreeg ik het volgende onderwerp:
       mix-blend-mode: multiply;
     }
 ```
-
+Deze class heb ik een position fixed, transform translate (om het op de muis te laten bewegen) en een mix-blend-mode gegeven, zodat het balletje op een bepaalde manier blend met de text eronder. Ik heb met verschillende mix-blend-modes geexperimenteerd, maar de multiply vond ik het mooist.
 
 # Testen
 Ik testte of het balletje op mobiel ook werkte. Dit werkte helaas niet, dus heb ik een andere animatie toegevoegd op mobiel die wel zichtbaar is. Dit effect laat ik ook op desktop zien voor het "silly" effect uit mijn concept.
