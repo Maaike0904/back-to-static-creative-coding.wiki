@@ -37,3 +37,12 @@ Deze class heb ik een position fixed, transform translate (om het op de muis te 
 Ik testte of het balletje op mobiel ook werkte. Dit werkte helaas niet, dus heb ik een andere animatie toegevoegd op mobiel die wel zichtbaar is. Dit effect laat ik ook op desktop zien voor het "silly" effect uit mijn concept.
 
 ![WhatsApp Image 2023-12-14 at 22 04 03](https://github.com/Maaike0904/back-to-static-creative-coding/assets/112861144/fd425da6-cd4f-4108-92ce-cae1401a15b2)
+
+## Proces
+
+https://github.com/Maaike0904/back-to-static-creative-coding/assets/112861144/f5cc805f-83cf-4612-a6fd-740183d836ec
+
+### Na feedback over kleurtjes toevoegen
+https://github.com/Maaike0904/back-to-static-creative-coding/assets/112861144/b627ab64-b88f-4e52-9d66-3cbeaf065ca4
+
+
