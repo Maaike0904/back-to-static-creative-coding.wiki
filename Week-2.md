@@ -28,10 +28,10 @@ Ik heb een cursor class toegevoegd binnen mijn unordered list.
       border-radius: 50%;
       pointer-events: none;
       transform: translate(-50%, -50%);
-      mix-blend-mode: multiply;
+      mix-blend-mode: darken;
     }
 ```
-Deze class heb ik een position fixed, transform translate (om het op de muis te laten bewegen) en een mix-blend-mode gegeven, zodat het balletje op een bepaalde manier blend met de text eronder. Ik heb met verschillende mix-blend-modes geexperimenteerd, maar de multiply vond ik het mooist.
+Deze class heb ik een position fixed, transform translate (om het op de muis te laten bewegen) en een mix-blend-mode gegeven, zodat het balletje op een bepaalde manier blend met de text eronder. Ik heb met verschillende mix-blend-modes geexperimenteerd, maar de darken vond ik het mooist. Zo poppen de kleuren er meer uit.
 
 # Testen
 Ik testte of het balletje op mobiel ook werkte. Dit werkte helaas niet, dus heb ik een andere animatie toegevoegd op mobiel die wel zichtbaar is. Dit effect laat ik ook op desktop zien voor het "silly" effect uit mijn concept.
