@@ -5,7 +5,7 @@
 ## Inspiratiebord
 <img width="574" alt="Scherm­afbeelding 2023-12-07 om 21 14 29" src="https://github.com/Maaike0904/back-to-static-creative-coding/assets/112861144/5811152d-a4b4-4205-aeab-5af02e225ac9">
 
-#Ontwerpen
+# Ontwerpen
 ## Schetsen
 ![WhatsApp Image 2023-12-08 at 12 58 04](https://github.com/Maaike0904/back-to-static-creative-coding/assets/112861144/78f01371-ae17-444b-a57c-db77b9385f9a)
 ![WhatsApp Image 2023-12-08 at 12 58 04](https://github.com/Maaike0904/back-to-static-creative-coding/assets/112861144/8ea19c24-ee41-4439-b4b2-2843449af59c)
