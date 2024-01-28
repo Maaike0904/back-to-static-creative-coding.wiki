@@ -3,6 +3,18 @@
 
 ### Code
 ```CSS
+  img {
+    filter: blur(5px);
+    /* filter: grayscale(100%); */
+  }
+
+  img:hover {
+    filter: none;
+    filter: drop-shadow(0px 0px 30px var(--green));
+  }
+```
+
+```CSS
 .card:hover {
     color: var(--spat);
     transition: color 1s;
